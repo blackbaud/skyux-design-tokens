@@ -3286,6 +3286,10 @@
       "250": {
         "$type": "duration",
         "$value": "250ms"
+      },
+      "6000": {
+        "$type": "duration",
+        "$value": "6000ms"
       }
     }
   }

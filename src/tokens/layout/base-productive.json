@@ -4089,6 +4089,10 @@
     "medium": {
       "$type": "duration",
       "$value": "{bb.duration.250}"
+    },
+    "auto_dismiss": {
+      "$type": "duration",
+      "$value": "{bb.duration.6000}"
     }
   }
 }
