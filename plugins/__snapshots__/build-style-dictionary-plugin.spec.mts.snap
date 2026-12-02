@@ -419,6 +419,7 @@ exports[`build styles > should generate the correct base, blackbaud, and modern 
   --bb-color-yellow_dark-900: #391800;
   --bb-duration-150: 150ms;
   --bb-duration-250: 250ms;
+  --bb-duration-6000: 6000ms;
   --bb-font-blkb_sans-fallback: Helvetica Neue, Arial, sans-serif;
   --bb-font-blkb_sans-name: BLKB Sans;
   --bb-font-monospaced-family: Menlo, Monaco, Consolas, Courier New, monospace;
@@ -1834,6 +1835,7 @@ exports[`build styles > should generate the correct base, blackbaud, and modern 
   --sky-comp-wizard-tabset-tabs-space-inset-left: var(--bb-size-fluid-150);
   --sky-comp-wizard-tabset-tabs-space-inset-right: var(--bb-size-fluid-150);
   --sky-comp-wizard-tabset-tabs-space-inset-top: var(--bb-size-0);
+  --sky-duration-auto_dismiss: var(--bb-duration-6000);
   --sky-duration-medium: var(--bb-duration-250);
   --sky-duration-short: var(--bb-duration-150);
   --sky-font-family-monospaced: var(--bb-font-monospaced-family);
@@ -2475,6 +2477,7 @@ exports[`build styles > should generate the correct base, blackbaud, and modern 
   --bb-color-yellow_dark-900: #391800;
   --bb-duration-150: 150ms;
   --bb-duration-250: 250ms;
+  --bb-duration-6000: 6000ms;
   --bb-font-blkb_sans-fallback: Helvetica Neue, Arial, sans-serif;
   --bb-font-blkb_sans-name: BLKB Sans;
   --bb-font-monospaced-family: Menlo, Monaco, Consolas, Courier New, monospace;
