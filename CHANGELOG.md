@@ -1,5 +1,12 @@
 # Changelog
 
+## [7.10.0](https://github.com/blackbaud/skyux-design-tokens/compare/7.9.0...7.10.0) (2026-12-02)
+
+
+### Features
+
+* add auto-dismiss duration tokens ([#525](https://github.com/blackbaud/skyux-design-tokens/issues/525)) ([3960e52](https://github.com/blackbaud/skyux-design-tokens/commit/3960e5292fe8706ed0f42843aa69f114d485607f))
+
 ## [7.9.0](https://github.com/blackbaud/skyux-design-tokens/compare/7.8.0...7.9.0) (2026-11-20)
 
 
