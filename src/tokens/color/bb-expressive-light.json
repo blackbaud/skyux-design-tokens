@@ -1,0 +1,10 @@
+{
+  "color": {
+    "text": {
+      "heading": {
+        "$type": "color",
+        "$value": "{bb.color.gray.1100}"
+      }
+    }
+  }
+}
