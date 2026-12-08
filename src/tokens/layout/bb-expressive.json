@@ -300,11 +300,11 @@
       "hero": {
         "1": {
           "$type": "letterSpacing",
-          "$value": "{bb.letter_spacing.tightest}"
+          "$value": "{bb.letter_spacing.tight}"
         },
         "2": {
           "$type": "letterSpacing",
-          "$value": "{bb.letter_spacing.tightest}"
+          "$value": "{bb.letter_spacing.tight}"
         }
       },
       "heading": {
