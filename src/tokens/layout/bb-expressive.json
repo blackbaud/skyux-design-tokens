@@ -310,7 +310,7 @@
       "heading": {
         "1": {
           "$type": "letterSpacing",
-          "$value": "{bb.letter_spacing.tighter}"
+          "$value": "{bb.letter_spacing.tight}"
         }
       }
     }
