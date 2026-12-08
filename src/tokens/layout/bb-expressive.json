@@ -470,27 +470,5 @@
         "$value": "{bb.border.radius.100}"
       }
     }
-  },
-  "image": {
-    "ratio": {
-      "hero": {
-        "$type": "other",
-        "$value": "{bb.image.ratio.16-9}"
-      },
-      "split": {
-        "$type": "other",
-        "$value": "{bb.image.ratio.3-2}"
-      },
-      "card": {
-        "$type": "other",
-        "$value": "{bb.image.ratio.3-2}"
-      },
-      "xs": {
-        "hero": {
-          "$type": "other",
-          "$value": "{bb.image.ratio.3-2}"
-        }
-      }
-    }
   }
 }
