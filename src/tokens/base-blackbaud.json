@@ -112,13 +112,25 @@
           "$type": "fontSizes",
           "$value": "0.6875rem"
         },
+        "250": {
+          "$type": "fontSizes",
+          "$value": "0.75rem"
+        },
         "300": {
           "$type": "fontSizes",
           "$value": "0.8125rem"
         },
+        "350": {
+          "$type": "fontSizes",
+          "$value": "0.875rem"
+        },
         "400": {
           "$type": "fontSizes",
           "$value": "0.9375rem"
+        },
+        "425": {
+          "$type": "fontSizes",
+          "$value": "1rem"
         },
         "500": {
           "$type": "fontSizes",
@@ -127,6 +139,10 @@
         "600": {
           "$type": "fontSizes",
           "$value": "1.1875rem"
+        },
+        "625": {
+          "$type": "fontSizes",
+          "$value": "1.25rem"
         },
         "650": {
           "$type": "fontSizes",
@@ -139,12 +155,32 @@
         "800": {
           "$type": "fontSizes",
           "$value": "1.6875rem"
+        },
+        "900": {
+          "$type": "fontSizes",
+          "$value": "1.875rem"
+        },
+        "1000": {
+          "$type": "fontSizes",
+          "$value": "2.25rem"
+        },
+        "1100": {
+          "$type": "fontSizes",
+          "$value": "3rem"
+        },
+        "1200": {
+          "$type": "fontSizes",
+          "$value": "3.75rem"
         }
       },
       "weight": {
-        "bold": {
+        "thin": {
           "$type": "fontWeights",
-          "$value": "700"
+          "$value": "100"
+        },
+        "extralight": {
+          "$type": "fontWeights",
+          "$value": "200"
         },
         "light": {
           "$type": "fontWeights",
@@ -154,9 +190,25 @@
           "$type": "fontWeights",
           "$value": "400"
         },
+        "medium": {
+          "$type": "fontWeights",
+          "$value": "500"
+        },
         "semibold": {
           "$type": "fontWeights",
           "$value": "600"
+        },
+        "bold": {
+          "$type": "fontWeights",
+          "$value": "700"
+        },
+        "extrabold": {
+          "$type": "fontWeights",
+          "$value": "800"
+        },
+        "black": {
+          "$type": "fontWeights",
+          "$value": "900"
         }
       },
       "style": {
@@ -213,6 +265,20 @@
           "$value": "{bb.font.blkb_sans.name}, {bb.font.blkb_sans.fallback}"
         }
       },
+      "blkb_sans_secondary": {
+        "name": {
+          "$type": "other",
+          "$value": "BLKB Sans"
+        },
+        "fallback": {
+          "$type": "other",
+          "$value": "Helvetica Neue, Arial, sans-serif"
+        },
+        "family": {
+          "$type": "other",
+          "$value": "{bb.font.blkb_sans.name}, {bb.font.blkb_sans.fallback}"
+        }
+      },
       "monospaced": {
         "family": {
           "$type": "other",
@@ -221,13 +287,17 @@
       }
     },
     "letter_spacing": {
-      "wider": {
+      "tight": {
         "$type": "letterSpacing",
-        "$value": "0.01rem"
+        "$value": "-0.046875rem"
       },
       "normal": {
         "$type": "letterSpacing",
         "$value": "normal"
+      },
+      "wider": {
+        "$type": "letterSpacing",
+        "$value": "0.01rem"
       },
       "widest": {
         "$type": "letterSpacing",
@@ -239,13 +309,25 @@
         "$type": "lineHeights",
         "$value": "calc(16/11)"
       },
+      "250": {
+        "$type": "lineHeights",
+        "$value": "calc(18/12)"
+      },
       "300": {
         "$type": "lineHeights",
         "$value": "calc(18/13)"
       },
+      "350": {
+        "$type": "lineHeights",
+        "$value": "calc(20/14)"
+      },
       "400": {
         "$type": "lineHeights",
         "$value": "calc(20/15)"
+      },
+      "425": {
+        "$type": "lineHeights",
+        "$value": "calc(24/16)"
       },
       "450": {
         "$type": "lineHeights",
@@ -263,6 +345,10 @@
         "$type": "lineHeights",
         "$value": "calc(28/19)"
       },
+      "625": {
+        "$type": "lineHeights",
+        "$value": "calc(28/20)"
+      },
       "650": {
         "$type": "lineHeights",
         "$value": "calc(28/21)"
@@ -274,6 +360,22 @@
       "800": {
         "$type": "lineHeights",
         "$value": "calc(36/27)"
+      },
+      "900": {
+        "$type": "lineHeights",
+        "$value": "calc(40/30)"
+      },
+      "1000": {
+        "$type": "lineHeights",
+        "$value": "calc(44/36)"
+      },
+      "1100": {
+        "$type": "lineHeights",
+        "$value": "calc(56/48)"
+      },
+      "1200": {
+        "$type": "lineHeights",
+        "$value": "calc(64/60)"
       }
     },
     "border": {
@@ -282,17 +384,25 @@
           "$type": "borderRadius",
           "$value": "0"
         },
-        "025": {
-          "$type": "borderRadius",
-          "$value": ".25rem"
-        },
         "012": {
           "$type": "borderRadius",
           "$value": ".125rem"
         },
+        "025": {
+          "$type": "borderRadius",
+          "$value": ".25rem"
+        },
         "050": {
           "$type": "borderRadius",
           "$value": ".5rem"
+        },
+        "075": {
+          "$type": "borderRadius",
+          "$value": ".75rem"
+        },
+        "100": {
+          "$type": "borderRadius",
+          "$value": "1rem"
         },
         "pill": {
           "$type": "borderRadius",
@@ -3191,6 +3301,10 @@
         "600": {
           "$type": "sizing",
           "$value": "6rem"
+        },
+        "800": {
+          "$type": "sizing",
+          "$value": "8rem"
         }
       },
       "fixed": {
@@ -3264,6 +3378,24 @@
           "$type": "sizing",
           "$value": "50ch, 40vw"
         }
+      }
+    },
+    "ratio": {
+      "21-9": {
+        "$type": "other",
+        "$value": "calc(21/9)"
+      },
+      "16-9": {
+        "$type": "other",
+        "$value": "calc(16/9)"
+      },
+      "3-2": {
+        "$type": "other",
+        "$value": "calc(3/2)"
+      },
+      "1-1": {
+        "$type": "other",
+        "$value": "1"
       }
     },
     "opacity": {

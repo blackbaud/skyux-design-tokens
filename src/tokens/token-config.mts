@@ -88,6 +88,23 @@ export const tokenConfig: TokenConfig = {
       ],
     },
     {
+      name: 'blackbaud-expressive',
+      path: 'base-blackbaud.json',
+      selector:
+        '.sky-theme-modern.sky-theme-brand-base.sky-theme-brand-blackbaud-expressive',
+      referenceTokens: [
+        {
+          name: 'bb-expressive-light',
+          selector: '.sky-theme-mode-light',
+          path: 'color/bb-expressive-light.json',
+        },
+        {
+          name: 'bb-expressive',
+          path: 'layout/bb-expressive.json',
+        },
+      ],
+    },
+    {
       name: 'default',
       selector: ':root',
       publicTokens: [
